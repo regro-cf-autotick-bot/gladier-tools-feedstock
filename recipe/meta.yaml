@@ -40,5 +40,4 @@ about:
 
 extra:
   recipe-maintainers:
-    - carterbox
-    - AdvancedPhotonSource/ptychodus
+    - conda-forge/ptychodus
